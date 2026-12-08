@@ -1,0 +1,104 @@
+{
+ "pages": {
+  "terminal": {
+   "scrollW": 1920,
+   "innerW": 1920,
+   "hscroll": false,
+   "offscreen": [],
+   "clipped": [],
+   "scrollH": 1416
+  },
+  "simulation": {
+   "scrollW": 1920,
+   "innerW": 1920,
+   "hscroll": false,
+   "offscreen": [],
+   "clipped": [],
+   "scrollH": 1080
+  },
+  "archive-t01": {
+   "scrollW": 1920,
+   "innerW": 1920,
+   "hscroll": false,
+   "offscreen": [],
+   "clipped": [],
+   "scrollH": 3018,
+   "tags": [
+    "FACT",
+    "INFERENCE",
+    "INFERENCE",
+    "FICTION",
+    "FICTION"
+   ],
+   "news": 3
+  },
+  "archive-t02": {
+   "scrollW": 1920,
+   "innerW": 1920,
+   "hscroll": false,
+   "offscreen": [],
+   "clipped": [],
+   "scrollH": 3016,
+   "tags": [
+    "FACT",
+    "INFERENCE",
+    "INFERENCE",
+    "FICTION",
+    "INFERENCE"
+   ],
+   "news": 3
+  },
+  "archive-t03": {
+   "scrollW": 1920,
+   "innerW": 1920,
+   "hscroll": false,
+   "offscreen": [],
+   "clipped": [],
+   "scrollH": 3038,
+   "tags": [
+    "FACT",
+    "INFERENCE",
+    "FICTION",
+    "FICTION",
+    "INFERENCE"
+   ],
+   "news": 3
+  },
+  "archive-t04": {
+   "scrollW": 1920,
+   "innerW": 1920,
+   "hscroll": false,
+   "offscreen": [],
+   "clipped": [],
+   "scrollH": 3067,
+   "tags": [
+    "INFERENCE",
+    "INFERENCE",
+    "FACT",
+    "INFERENCE",
+    "FICTION"
+   ],
+   "news": 3
+  },
+  "archive-t05": {
+   "scrollW": 1920,
+   "innerW": 1920,
+   "hscroll": false,
+   "offscreen": [],
+   "clipped": [],
+   "scrollH": 3626,
+   "tags": [
+    "FACT",
+    "INFERENCE",
+    "INFERENCE",
+    "FICTION",
+    "FICTION",
+    "INFERENCE",
+    "FICTION",
+    "FICTION"
+   ],
+   "news": 3
+  }
+ },
+ "consoleErrors": []
+}

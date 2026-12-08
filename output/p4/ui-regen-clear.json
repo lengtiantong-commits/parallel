@@ -1,0 +1,42 @@
+{
+ "steps": {
+  "generate": {
+   "uiRetries": 0,
+   "id": "FILE NO. UNI-6480"
+  },
+  "regenerate": {
+   "uiRetries": 0,
+   "requestsIncludingRetries": 1,
+   "id1": "FILE NO. UNI-6480",
+   "id2": "FILE NO. UNI-7358",
+   "newWorld": true,
+   "historyCount": 2,
+   "hist": [
+    {
+     "id": "UNI-7358",
+     "name": "永生纪元",
+     "hyp": "如果人类可以永生？"
+    },
+    {
+     "id": "UNI-6480",
+     "name": "永生纪元",
+     "hyp": "如果人类可以永生？"
+    }
+   ],
+   "hypothesisSame": true
+  },
+  "clearAll": {
+   "dialog": "清空全部历史记录？",
+   "afterCancel": 2,
+   "afterConfirm": 0,
+   "historySectionGone": true,
+   "terminalOk": true,
+   "storage": null,
+   "afterReloadTerminalOk": true
+  }
+ },
+ "failuresSeen": [],
+ "dialog": "清空全部历史记录？",
+ "consoleErrors": [],
+ "hscroll": false
+}

@@ -1,0 +1,3 @@
+npm notice run start
+npm notice run tsx src/index.ts
+[parallel-server] http://localhost:3001
